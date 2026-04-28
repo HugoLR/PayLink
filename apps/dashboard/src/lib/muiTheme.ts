@@ -132,6 +132,40 @@ export const theme = createTheme({
 				},
 			},
 		},
+		// Focus color — rui-blue (#494fdf) para estados interactivos de formulario
+		MuiOutlinedInput: {
+			styleOverrides: {
+				root: {
+					'&.Mui-focused .MuiOutlinedInput-notchedOutline': {
+						borderColor: '#494fdf',
+						borderWidth: '2px',
+					},
+				},
+			},
+		},
+		MuiInputLabel: {
+			styleOverrides: {
+				root: {
+					'&.Mui-focused': {
+						color: '#494fdf',
+					},
+				},
+			},
+		},
+		MuiAlert: {
+			styleOverrides: {
+				root: {
+					borderRadius: '12px',
+					boxShadow: 'none',
+					fontFamily: '"Inter", "Arial", sans-serif',
+					fontSize: '0.9375rem',
+					fontWeight: 500,
+				},
+				// filled variants usan palette.success/error.main como bg — ya configurados arriba
+				filledSuccess: { color: '#ffffff', '& .MuiAlert-icon': { color: '#ffffff' } },
+				filledError: { color: '#ffffff', '& .MuiAlert-icon': { color: '#ffffff' } },
+			},
+		},
 		MuiCard: {
 			styleOverrides: {
 				root: { borderRadius: '20px', boxShadow: 'none' },
