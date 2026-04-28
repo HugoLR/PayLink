@@ -1,0 +1,99 @@
+@import 'tailwindcss';
+
+@theme {
+	/* ─── Fuentes ───────────────────────────────────────────────────── */
+	--font-display: 'Urbanist';
+	--font-body: 'Inter', 'Arial';
+
+	/* ─── Color: Primarios ──────────────────────────────────────────── */
+	--color-rui-dark: #191c1f;
+	--color-rui-white: #ffffff;
+	--color-rui-surface: #f4f4f4;
+
+	/* ─── Color: Brand / Interactivos ───────────────────────────────── */
+	--color-rui-blue: #494fdf;
+	--color-rui-action-blue: #4f55f1;
+	--color-rui-blue-text: #376cd5;
+
+	/* ─── Color: Semánticos ─────────────────────────────────────────── */
+	--color-rui-danger: #e23b4a;
+	--color-rui-deep-pink: #e61e49;
+	--color-rui-warning: #ec7e00;
+	--color-rui-yellow: #b09000;
+	--color-rui-teal: #00a87e;
+	--color-rui-light-green: #428619;
+	--color-rui-green-text: #006400;
+	--color-rui-light-blue: #007bc2;
+	--color-rui-brown: #936d62;
+	--color-rui-red-text: #8b0000;
+
+	/* ─── Color: Escala neutra ──────────────────────────────────────── */
+	--color-rui-slate: #505a63;
+	--color-rui-cool-gray: #8d969e;
+	--color-rui-gray-tone: #c9c9cd;
+
+	/* ─── Tipografía: tamaños con tracking y leading del DESIGN.md ──── */
+
+	/* Stadium-scale: 136px, weight 500, tracking -2.72px */
+	--text-display-mega: 8.5rem;
+	--text-display-mega--line-height: 1;
+	--text-display-mega--letter-spacing: -0.17rem;
+
+	/* Hero: 80px, tracking -0.8px */
+	--text-display-hero: 5rem;
+	--text-display-hero--line-height: 1;
+	--text-display-hero--letter-spacing: -0.05rem;
+
+	/* Section heading: 48px, tracking -0.48px */
+	--text-section: 3rem;
+	--text-section--line-height: 1.21;
+	--text-section--letter-spacing: -0.03rem;
+
+	/* Sub-heading: 40px, tracking -0.4px */
+	--text-sub: 2.5rem;
+	--text-sub--line-height: 1.2;
+	--text-sub--letter-spacing: -0.025rem;
+
+	/* Card title: 32px, tracking -0.32px */
+	--text-card-title: 2rem;
+	--text-card-title--line-height: 1.19;
+	--text-card-title--letter-spacing: -0.02rem;
+
+	/* Feature title: 24px */
+	--text-feature: 1.5rem;
+	--text-feature--line-height: 1.33;
+
+	/* Nav / UI: 20px */
+	--text-nav: 1.25rem;
+	--text-nav--line-height: 1.4;
+
+	/* Body Large: 18px, tracking -0.09px */
+	--text-body-lg: 1.125rem;
+	--text-body-lg--line-height: 1.56;
+	--text-body-lg--letter-spacing: -0.005625rem;
+
+	/* Body: 16px, tracking +0.24px */
+	--text-body: 1rem;
+	--text-body--line-height: 1.5;
+	--text-body--letter-spacing: 0.015rem;
+
+	/* ─── Border Radius ─────────────────────────────────────────────── */
+	--radius-card-sm: 12px; /* navegación, elementos pequeños */
+	--radius-card: 20px; /* feature cards */
+	--radius-pill: 9999px; /* todos los botones — universal en Revolut */
+
+	/* ─── Breakpoints (DESIGN.md §8) ───────────────────────────────── */
+	--breakpoint-mobile: 400px;
+	--breakpoint-tablet: 720px;
+	--breakpoint-desktop: 1024px;
+	--breakpoint-lg: 1280px;
+	--breakpoint-xl: 1920px;
+}
+
+/* ─── Base reset alineado con Revolut ──────────────────────────────── */
+html {
+	font-family: var(--font-body);
+	color: var(--color-rui-dark);
+	background-color: var(--color-rui-white);
+	-webkit-font-smoothing: antialiased;
+}
