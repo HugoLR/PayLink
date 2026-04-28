@@ -1,0 +1,31 @@
+{
+	"name": "@paylink/api",
+	"version": "1.0.0",
+	"private": true,
+	"scripts": {
+		"dev": "tsx watch src/index.ts",
+		"build": "tsc",
+		"start": "node dist/index.js",
+		"lint": "eslint src",
+		"db:generate": "prisma generate",
+		"db:push": "prisma db push",
+		"db:studio": "prisma studio",
+		"db:reset": "prisma db push --force-reset"
+	},
+	"dependencies": {
+		"@prisma/client": "^5.22.0",
+		"cors": "^2.8.5",
+		"dotenv": "^16.4.0",
+		"express": "^4.21.0",
+		"nanoid": "^3.3.7",
+		"stripe": "^17.0.0"
+	},
+	"devDependencies": {
+		"@types/cors": "^2.8.17",
+		"@types/express": "^4.17.21",
+		"@types/node": "^20.0.0",
+		"prisma": "^5.22.0",
+		"tsx": "^4.19.0",
+		"typescript": "*"
+	}
+}
