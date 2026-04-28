@@ -1,7 +1,17 @@
 import Stripe from 'stripe';
 import { linksService } from '../links/links.service';
 
-const stripe = new Stripe(process.env['STRIPE_SECRET_KEY'] ?? '');
+// Lazy init — evita que el servidor falle al arrancar sin STRIPE_SECRET_KEY
+let _stripe: Stripe | null = null;
+
+function getStripe(): Stripe {
+	if (!_stripe) {
+		const key = process.env['STRIPE_SECRET_KEY'];
+		if (!key) throw new Error('STRIPE_SECRET_KEY no está configurada');
+		_stripe = new Stripe(key);
+	}
+	return _stripe;
+}
 
 export const paymentsService = {
 	async createIntent(linkId: string): Promise<{ clientSecret: string }> {
@@ -15,7 +25,7 @@ export const paymentsService = {
 			throw new Error('ALREADY_PAID');
 		}
 
-		const intent = await stripe.paymentIntents.create({
+		const intent = await getStripe().paymentIntents.create({
 			amount: link.amount,
 			currency: link.currency.toLowerCase(),
 			metadata: { linkId },
@@ -31,7 +41,7 @@ export const paymentsService = {
 	async handleWebhook(payload: Buffer, signature: string): Promise<void> {
 		const webhookSecret = process.env['STRIPE_WEBHOOK_SECRET'] ?? '';
 
-		const event = stripe.webhooks.constructEvent(payload, signature, webhookSecret);
+		const event = getStripe().webhooks.constructEvent(payload, signature, webhookSecret);
 
 		if (event.type !== 'payment_intent.succeeded') {
 			return;
