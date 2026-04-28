@@ -1,0 +1,17 @@
+meta {
+  name: Create Payment Intent
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/payments/intent
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "linkId": "{{linkId}}"
+  }
+}

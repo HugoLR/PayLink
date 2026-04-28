@@ -1,0 +1,18 @@
+meta {
+  name: Create Link
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/links
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "concept": "Consultoría",
+    "amount": 150000
+  }
+}
