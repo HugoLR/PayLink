@@ -1,0 +1,21 @@
+# Dependencias
+node_modules
+
+# Builds
+dist
+.angular
+
+# Tests
+coverage
+
+# Variables de entorno
+*.env
+.env.*
+!.env.example
+
+# Base de datos local (SQLite — solo para desarrollo)
+*.db
+*.db-journal
+
+# Migraciones de Prisma (se generan automáticamente, no se versionan)
+prisma/migrations
