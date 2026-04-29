@@ -9,7 +9,7 @@ export default function StatusBadge({ status }: Props) {
 	return (
 		<span
 			className={`inline-flex items-center px-3 py-1 rounded-pill text-sm font-medium ${
-				isPaid ? 'bg-rui-teal/10 text-rui-teal' : 'bg-rui-surface text-rui-cool-gray'
+				isPaid ? 'bg-rui-teal/10 text-rui-teal' : 'bg-rui-warning/10 text-rui-slate'
 			}`}
 		>
 			{isPaid ? 'Pagado' : 'Pendiente'}
