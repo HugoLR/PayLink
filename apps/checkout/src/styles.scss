@@ -1,0 +1,16 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html,
+body {
+	height: 100%;
+	font-family: 'Urbanist', system-ui, sans-serif;
+	background: #ffffff;
+	color: #191c1f;
+	-webkit-font-smoothing: antialiased;
+}

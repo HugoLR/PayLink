@@ -1,0 +1,223 @@
+:host {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+.checkout-page {
+	display: flex;
+	flex-direction: column;
+}
+
+// ── Header ──────────────────────────────────────────────────────────────────
+
+.checkout-header {
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	background: #ffffff;
+	border-bottom: 1px solid #c9c9cd;
+
+	&__inner {
+		max-width: 1024px;
+		margin: 0 auto;
+		padding: 0 32px;
+		height: 64px;
+		display: flex;
+		align-items: center;
+	}
+}
+
+.brand-name {
+	font-family: 'Urbanist', system-ui, sans-serif;
+	font-size: 20px;
+	line-height: 1.4;
+	letter-spacing: 0.015rem;
+	font-weight: 500;
+}
+
+// ── Main ────────────────────────────────────────────────────────────────────
+
+.checkout-main {
+	flex: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 48px 16px;
+}
+
+// ── State containers ─────────────────────────────────────────────────────────
+
+.state-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 16px;
+	text-align: center;
+	max-width: 400px;
+}
+
+.state-icon {
+	width: 56px;
+	height: 56px;
+	border-radius: 50%;
+	background: #f4f4f4;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #505a63;
+
+	&--success {
+		background: #00a87e;
+		color: #fff;
+	}
+
+	&--error {
+		background: #e23b4a;
+		color: #fff;
+	}
+}
+
+.state-title {
+	font-size: 24px;
+	font-weight: 500;
+	color: #191c1f;
+	letter-spacing: -0.32px;
+}
+
+.state-text {
+	font-size: 16px;
+	color: #505a63;
+	letter-spacing: 0.24px;
+	line-height: 1.5;
+}
+
+// ── Payment card ─────────────────────────────────────────────────────────────
+
+.payment-card {
+	width: 100%;
+	max-width: 480px;
+	background: #f4f4f4;
+	border-radius: 20px;
+	padding: 32px;
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.payment-info {
+	.payment-label {
+		font-size: 14px;
+		color: #8d969e;
+		letter-spacing: 0.24px;
+		margin-bottom: 6px;
+	}
+
+	.payment-concept {
+		font-size: 20px;
+		font-weight: 500;
+		color: #191c1f;
+		letter-spacing: -0.32px;
+		margin-bottom: 8px;
+	}
+
+	.payment-amount {
+		font-size: 40px;
+		font-weight: 500;
+		color: #191c1f;
+		letter-spacing: -0.4px;
+		line-height: 1.2;
+	}
+}
+
+.payment-divider {
+	height: 1px;
+	background: #c9c9cd;
+}
+
+.payment-element-container {
+	min-height: 180px;
+}
+
+.payment-error {
+	font-size: 14px;
+	color: #e23b4a;
+	letter-spacing: 0.24px;
+}
+
+// ── Pay button ───────────────────────────────────────────────────────────────
+
+.btn-pay {
+	background: #191c1f;
+	color: #ffffff;
+	border: none;
+	border-radius: 9999px;
+	padding: 14px 32px;
+	font:
+		500 16px 'Urbanist',
+		system-ui,
+		sans-serif;
+	letter-spacing: 0.16px;
+	cursor: pointer;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	transition: opacity 0.15s ease;
+
+	&:hover:not(:disabled) {
+		opacity: 0.85;
+	}
+
+	&:disabled {
+		opacity: 0.6;
+		cursor: not-allowed;
+	}
+
+	// Override mat-spinner color inside dark button
+	::ng-deep .mat-mdc-progress-spinner circle {
+		stroke: #ffffff;
+	}
+}
+
+// ── Footer ───────────────────────────────────────────────────────────────────
+
+.checkout-footer {
+	padding: 24px;
+	text-align: center;
+	color: #8d969e;
+	font-size: 13px;
+	letter-spacing: 0.24px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+
+	strong {
+		color: #505a63;
+		font-weight: 600;
+	}
+}
+
+// ── Responsive ───────────────────────────────────────────────────────────────
+
+@media (max-width: 720px) {
+	.checkout-header__inner {
+		padding: 0 16px;
+	}
+
+	.checkout-main {
+		padding: 24px 16px;
+		align-items: flex-start;
+	}
+
+	.payment-card {
+		border-radius: 16px;
+		padding: 24px;
+	}
+
+	.payment-info .payment-amount {
+		font-size: 32px;
+	}
+}
