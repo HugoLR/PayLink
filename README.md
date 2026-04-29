@@ -4,11 +4,7 @@ PayLink is a proof-of-concept application for generating and managing payment li
 
 ## Demo
 
-<div align="center">
-  <a href="https://www.loom.com/share/4aa1c056c1d24d72b1bef765aec9049f">
-    <img src="https://cdn.loom.com/sessions/thumbnails/4aa1c056c1d24d72b1bef765aec9049f-with-play.gif" alt="Watch the demo" width="700" />
-  </a>
-</div>
+[![Watch the demo](docs/demo-thumbnail.png)](https://www.loom.com/share/4aa1c056c1d24d72b1bef765aec9049f)
 
 ## Architecture
 
