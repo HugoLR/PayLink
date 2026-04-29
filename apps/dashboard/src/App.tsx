@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import Header from '@/components/Header';
-import LinksList from '@/components/LinksList';
-import CreateLinkModal from '@/components/CreateLinkModal';
+import Header from '@/components/header';
+import LinksList from '@/components/links-list';
+import CreateLinkModal from '@/components/create-link-modal';
 
 export default function App() {
 	const [modalOpen, setModalOpen] = useState(false);

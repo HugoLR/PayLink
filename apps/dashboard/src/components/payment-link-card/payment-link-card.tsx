@@ -1,7 +1,7 @@
 import { memo } from 'react';
 import type { PaymentLink } from '@/types/paymentLink';
-import StatusBadge from './StatusBadge';
-import CopyUrlButton from './CopyUrlButton';
+import StatusBadge from '@/components/status-badge';
+import CopyUrlButton from '@/components/copy-url-button';
 import { formatAmount, getPayUrl } from '@/lib/format';
 
 interface Props {

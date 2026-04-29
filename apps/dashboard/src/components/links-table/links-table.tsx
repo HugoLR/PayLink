@@ -6,8 +6,8 @@ import TableContainer from '@mui/material/TableContainer';
 import TableHead from '@mui/material/TableHead';
 import TableRow from '@mui/material/TableRow';
 import type { PaymentLink } from '@/types/paymentLink';
-import StatusBadge from './StatusBadge';
-import CopyUrlButton from './CopyUrlButton';
+import StatusBadge from '@/components/status-badge';
+import CopyUrlButton from '@/components/copy-url-button';
 import { formatAmount, formatDate, getPayUrl } from '@/lib/format';
 
 const headerSx = {

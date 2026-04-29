@@ -1,9 +1,9 @@
 import Skeleton from '@mui/material/Skeleton';
 import Alert from '@mui/material/Alert';
 import { useLinks } from '@/hooks/useLinks';
-import EmptyState from './EmptyState';
-import LinksTable from './LinksTable';
-import PaymentLinkCard from './PaymentLinkCard';
+import EmptyState from '@/components/empty-state';
+import LinksTable from '@/components/links-table';
+import PaymentLinkCard from '@/components/payment-link-card';
 
 function LoadingSkeleton() {
 	return (
